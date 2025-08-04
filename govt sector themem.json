@@ -1,0 +1,98 @@
+{
+  "name": "Modern Vibrant Theme",
+  "dataColors": ["#A64AC9", "#FFC300", "#7AC943", "#00B0F0", "#A6A6A6", "#F6600D", "#FF6F61", "#6B5B95", "#88B04B"],
+  "background": "#FFFFFF",
+  "foreground": "#000000",
+  "tableAccent": "#A64AC9",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "color": [{ "solid": { "color": "#000000" } }],
+        "background": [{ "solid": { "color": "#FFFFFF" } }],
+        "border": [{ "solid": { "color": "#E0E0E0" } }]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [{ "color": { "solid": { "color": "#A64AC9" } } }],
+        "categoryLabels": [{ "color": { "solid": { "color": "#000000" } } }]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "columnHeaders": [{
+          "fontColor": { "solid": { "color": "#000000" } },
+          "backColor": { "solid": { "color": "#FFFFFF" } }
+        }],
+        "values": [{
+          "fontColor": { "solid": { "color": "#000000" } },
+          "backColor": { "solid": { "color": "#FFFFFF" } }
+        }],
+        "total": [{
+          "fontColor": { "solid": { "color": "#000000" } },
+          "backColor": { "solid": { "color": "#F2F2F2" } }
+        }],
+        "grid": [{
+          "outlineColor": { "solid": { "color": "#D9D9D9" } }
+        }]
+      }
+    },
+    "kpi": {
+      "*": {
+        "indicator": [{ "color": { "solid": { "color": "#7AC943" } } }],
+        "subtitles": [{ "color": { "solid": { "color": "#000000" } } }],
+        "trend": [{ "color": { "solid": { "color": "#A64AC9" } } }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "header": [{ "color": { "solid": { "color": "#000000" } } }],
+        "items": [{ "color": { "solid": { "color": "#000000" } } }],
+        "background": [{ "solid": { "color": "#FFFFFF" } }],
+        "outlineColor": { "solid": { "color": "#CCCCCC" } }
+      }
+    },
+    "tooltip": {
+      "*": {
+        "color": [{ "solid": { "color": "#000000" } }],
+        "background": [{ "solid": { "color": "#FFFFFF" } }]
+      }
+    },
+    "columnChart": {
+      "*": {
+        "labels": [{ "color": { "solid": { "color": "#000000" } } }],
+        "titleText": [{ "color": { "solid": { "color": "#000000" } } }]
+      }
+    },
+    "barChart": {
+      "*": {
+        "labels": [{ "color": { "solid": { "color": "#000000" } } }],
+        "titleText": [{ "color": { "solid": { "color": "#000000" } } }]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "labels": [{ "color": { "solid": { "color": "#A64AC9" } } }],
+        "titleText": [{ "color": { "solid": { "color": "#000000" } } }]
+      }
+    },
+    "pieChart": {
+      "*": {
+        "labels": [{ "color": { "solid": { "color": "#000000" } } }],
+        "titleText": [{ "color": { "solid": { "color": "#000000" } } }]
+      }
+    },
+    "treemap": {
+      "*": {
+        "labels": [{ "color": { "solid": { "color": "#FFFFFF" } } }],
+        "titleText": [{ "color": { "solid": { "color": "#000000" } } }]
+      }
+    },
+    "donutChart": {
+      "*": {
+        "labels": [{ "color": { "solid": { "color": "#000000" } } }],
+        "titleText": [{ "color": { "solid": { "color": "#000000" } } }]
+      }
+    }
+  }
+}
